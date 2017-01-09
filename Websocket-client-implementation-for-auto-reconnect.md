@@ -55,7 +55,7 @@ WebSocketClient.prototype.reconnect = function(e){
 	setTimeout(function(){
 		console.log("WebSocketClient: reconnecting...");
 		that.open(that.url);
-	},this.autoReconnectInterval);
+	},that.autoReconnectInterval);
 }
 WebSocketClient.prototype.onopen = function(e){	console.log("WebSocketClient: open",arguments);	}
 WebSocketClient.prototype.onmessage = function(data,flags,number){	console.log("WebSocketClient: message",arguments);	}
