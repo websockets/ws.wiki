@@ -18,7 +18,7 @@ WebSocketClient.prototype.open = function(url){
 	});
 	this.instance.on('message',(data,flags)=>{
 		this.number ++;
-		this.onmessage(data,flags,number);
+		this.onmessage(data,flags,this.number);
 	});
 	this.instance.on('close',(e)=>{
 		switch (e){
