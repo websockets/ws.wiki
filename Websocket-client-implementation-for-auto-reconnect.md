@@ -73,7 +73,7 @@ wsc.onopen = function(e){
 	this.send("Hello World !");
 }
 wsc.onmessage = function(data,flags,number){
-	console.log("WebSocketClient message #${number}: ",data);
+	console.log(`WebSocketClient message #${number}: `,data);
 }
 ```
 
