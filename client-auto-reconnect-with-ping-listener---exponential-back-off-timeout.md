@@ -82,7 +82,8 @@ module.exports = WebSocketClient;
 ```
 
 ```js
-const wss = new WebSocket('wss://...');
+const WebSocketClient = require('./WebSocketClient');
+const wss = new WebSocketClient('wss://...');
 wss.onMessage = (e) => {};
 wss.onOpen = (e) => {};
 wss.onClose = (e) => {};
