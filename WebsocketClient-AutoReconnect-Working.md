@@ -1,9 +1,7 @@
+Working version of reconnect. Actualy survives if Server goes offline
 
 
-
-
-
-`
+```
 'use strict';
 const URL = 'ws://localhost:8080/ocpp-id-' + Math.floor(Math.random());
 const WebSocket = require('ws');
@@ -122,4 +120,4 @@ wsc.onmessage = function(data, flags, number) {
     console.log(`WebSocketClient message #${number}: `, data);
 }
 
-`
+```
