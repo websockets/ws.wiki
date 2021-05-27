@@ -1,7 +1,7 @@
 Working version of reconnect. Actualy survives if Server goes offline
 
 
-```
+```javascript
 'use strict';
 const URL = 'ws://localhost:8080/ocpp-id-' + Math.floor(Math.random());
 const WebSocket = require('ws');
